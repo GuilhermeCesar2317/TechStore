@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: black;
+    margin: 0;
+    padding: 0;
+}
+
+.container_nav {
+    padding: 2px;
+    text-align: right;
+    border: #333 solid 1px;
+    border-radius: 10px;
+}
+
+.ulist {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: flex-end;
+    color: #0affff;
+    padding: 5px 10px;
+}
+
+.ulist li a {
+    margin-right: 20px;
+    text-decoration: none;
+    margin: 5px;
+}
+
+
+h1 {
+    color: #333;
+    text-align: center;
+    font-size: 60px;
+    color: #000871;
+    background: linear-gradient(to right, #51a6d8, #063883);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.container_nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container_section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 20px;
+}
+
+h2 {
+    color: #000871;
+    background: linear-gradient(to right, #052538, #0f52ba);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.card {
+    border: #000871 solid 1px;
+    border-radius: 20px;
+    background-color: #0048b4;
+    color: lightgray;
+    max-width: 270px;
+    padding: 0px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 0px;
+}
+
+.pd {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+button {
+    display: flex;
+    border-radius: 10px;
+    border: #000871 solid 2px;
+}
+
+.card img {
+    max-width: 100%;
+    max-height: 156px;
+    border-radius: 10px
+
+}
+
+.rodape1 .button2 {
+    background-color: #201e1e;
+    color: #fff;
+    text-align: left;
+    padding: 10px;
+    margin: 10px;
+}
+
+footer {
+    text-align: center;
+    background-color: #000000;
+    color: #fff;
+    padding: 10px;
+    margin: 0;
+}
+
+.ofertas {
+    color: white;
+}
